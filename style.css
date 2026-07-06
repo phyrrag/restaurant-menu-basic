@@ -1,0 +1,15 @@
+* {
+    background-color: black;
+    color: white;
+    font-family: "Comic Sans MS", "Comic Sans", sans-serif;
+}
+
+div #logo {
+    width: auto;
+    border: none;
+}
+
+div img {
+    width: 100px;
+    border: 1px solid white;
+}
