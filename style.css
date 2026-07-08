@@ -1,8 +1,37 @@
 * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
     background-color: black;
     color: white;
     font-family: "Comic Sans MS", "Comic Sans", sans-serif;
 }
+
+body {
+    height: 100vh;
+    text-align: center;
+}
+
+.top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+.drinks,
+.foods {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 50px;
+   margin-top: 10px;
+}
+
 
 div #logo {
     width: auto;
@@ -12,4 +41,9 @@ div #logo {
 div img {
     width: 100px;
     border: 1px solid white;
+    cursor: pointer;
+}
+
+img:hover {
+    border: 1px solid yellow
 }
